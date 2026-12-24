@@ -1,5 +1,5 @@
 {
-    "version": "2.2.7",
+    "version": "2.2.8",
     "description": "Music player for your own music and YouTube Music, with hi-fi audio",
     "homepage": "https://github.com/Araryarch67/Riflay",
     "license": "AGPL-3.0-only",
@@ -10,8 +10,8 @@
     "notes": "Your library, settings and sign-ins are kept in %APPDATA%\\dev.riflay\\riflay, so updating or uninstalling keeps them.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Araryarch67/Riflay/releases/download/v2.2.7/Riflay-windows-x64.zip",
-            "hash": "c137778e43e3309d534af777a4f653b9311822217e42be1de8af51cb41657414"
+            "url": "https://github.com/Araryarch67/Riflay/releases/download/v2.2.8/Riflay-windows-x64.zip",
+            "hash": "2c209f694e716b5e5b1f441f70d09daf5c6c3ee672636313fdfedd4c0d9c7316"
         }
     },
     "shortcuts": [
